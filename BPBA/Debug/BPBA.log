@@ -1,0 +1,384 @@
+﻿生成启动时间为 2019/7/31 21:52:09。
+     1>项目“D:\DAO\MyProgram\BatchDecision\6666\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\BPBA\BPBA.vcxproj”在节点 2 上(Build 个目标)。
+     1>ClCompile:
+         E:\MicrosoftVisualStudio12\VC\bin\CL.exe /c /IE:\IBM\concert\include /IE:\IBM\cplex\include /Zi /nologo /W3 /WX- /Od /Oy- /D WIN32 /D NDEBUG /D _CONSOLE /D IL_STD /D OSLMSDLL /D _AFXDLL /Gm /EHsc /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"stdafx.h" /Fp"Debug\BPBA.pch" /Fo"Debug\\" /Fd"Debug\vc120.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         E:\MicrosoftVisualStudio12\VC\bin\CL.exe /c /IE:\IBM\concert\include /IE:\IBM\cplex\include /Zi /nologo /W3 /WX- /Od /Oy- /D WIN32 /D NDEBUG /D _CONSOLE /D IL_STD /D OSLMSDLL /D _AFXDLL /Gm /EHsc /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"stdafx.h" /Fp"Debug\BPBA.pch" /Fo"Debug\\" /Fd"Debug\vc120.pdb" /Gd /TP /analyze- /errorReport:prompt BPBA.cpp furnace.cpp MakeStack.cpp MyList.cpp MyTS.cpp Ob.cpp Para.cpp stack.cpp VDS_NODE.cpp
+         VDS_NODE.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         stack.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>stack.cpp(190): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>stack.cpp(792): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>stack.cpp(1039): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>stack.cpp(1040): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>stack.cpp(1619): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>stack.cpp(1627): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+         Para.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>Para.cpp(25): warning C4305: “=”: 从“double”到“float”截断
+         Ob.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>Ob.cpp(318): warning C4244: “return”: 从“LONGLONG”转换到“int”，可能丢失数据
+     1>Ob.cpp(479): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>Ob.cpp(346): warning C4101: “c”: 未引用的局部变量
+     1>Ob.cpp(711): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>Ob.cpp(765): warning C4554: “|”: 检查运算符优先级可能存在的错误；使用圆括号阐明优先级
+         MyTS.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>MyTS.cpp(88): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(99): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(198): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(314): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(606): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(638): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(690): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(697): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(907): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1000): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+     1>MyTS.cpp(1062): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1063): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1085): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1102): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1113): warning C4101: “maxobj”: 未引用的局部变量
+     1>MyTS.cpp(1149): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(1170): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1171): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1194): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1217): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1242): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1264): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1289): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1311): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1418): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+     1>MyTS.cpp(1460): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(1481): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1489): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1524): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MyTS.cpp(1590): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1607): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1651): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MyTS.cpp(1708): warning C4101: “a”: 未引用的局部变量
+     1>MyTS.cpp(1709): warning C4101: “b”: 未引用的局部变量
+     1>MyTS.cpp(1710): warning C4101: “c”: 未引用的局部变量
+     1>MyTS.cpp(2239): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(2417): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(2542): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(2547): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(2561): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(2716): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MyTS.cpp(2842): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(2874): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+     1>MyTS.cpp(2941): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MyTS.cpp(2948): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3130): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3250): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3251): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3252): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3253): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3254): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MyTS.cpp(3479): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+         MyList.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         MakeStack.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>MakeStack.cpp(63): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(230) : 参见“fscanf”的声明
+     1>MakeStack.cpp(83): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(283) : 参见“scanf”的声明
+     1>MakeStack.cpp(85): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(283) : 参见“scanf”的声明
+     1>MakeStack.cpp(87): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(283) : 参见“scanf”的声明
+     1>MakeStack.cpp(89): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(283) : 参见“scanf”的声明
+     1>MakeStack.cpp(91): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(283) : 参见“scanf”的声明
+     1>MakeStack.cpp(221): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MakeStack.cpp(235): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MakeStack.cpp(282): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+     1>MakeStack.cpp(296): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(309): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MakeStack.cpp(338): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(358): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(378): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(398): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(418): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(438): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(473): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(175): warning C4101: “file”: 未引用的局部变量
+     1>MakeStack.cpp(171): warning C4101: “endtime”: 未引用的局部变量
+     1>MakeStack.cpp(1662): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(1721): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(1754): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MakeStack.cpp(2009): warning C4800: “BOOL”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(2010): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(2015): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(2036): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(2095): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(2096): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>MakeStack.cpp(2991): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(3021): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(3024): warning C4804: “<”: 在操作中使用类型“bool”不安全
+     1>MakeStack.cpp(3047): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(3050): warning C4804: “<”: 在操作中使用类型“bool”不安全
+     1>MakeStack.cpp(3073): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(3076): warning C4804: “<”: 在操作中使用类型“bool”不安全
+     1>MakeStack.cpp(3099): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(3102): warning C4804: “<”: 在操作中使用类型“bool”不安全
+     1>MakeStack.cpp(3126): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>MakeStack.cpp(3129): warning C4804: “<”: 在操作中使用类型“bool”不安全
+     1>MakeStack.cpp(3518): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(3554): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(3583): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>MakeStack.cpp(4083): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>MakeStack.cpp(4123): warning C4101: “flag”: 未引用的局部变量
+         furnace.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+         BPBA.cpp
+         _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+     1>E:\IBM\cplex\include\ilcplex/ilocplexi.h(3428): warning C4996: 'IloCplex::PresolveCallbackI::~PresolveCallbackI': 被声明为已否决
+                 E:\IBM\cplex\include\ilcplex/ilocplexi.h(2013) : 编译器已在此处生成“IloCplex::PresolveCallbackI::~PresolveCallbackI”
+                 此诊断出现在编译器生成的函数“void *IloCplex::PresolveCallbackI::__delDtor(unsigned int)”中
+                 E:\IBM\cplex\include\ilcplex/ilocplexi.h(2013) : 编译器已在此处生成“IloCplex::PresolveCallbackI::~PresolveCallbackI”
+     1>BPBA.cpp(326): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(346) : 参见“_vsnprintf”的声明
+     1>BPBA.cpp(328): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\time.inl(112) : 参见“localtime”的声明
+     1>BPBA.cpp(329): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(356) : 参见“sprintf”的声明
+     1>BPBA.cpp(330): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(356) : 参见“sprintf”的声明
+     1>BPBA.cpp(331): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(356) : 参见“sprintf”的声明
+     1>BPBA.cpp(333): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(379): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdlib.h(937) : 参见“itoa”的声明
+     1>BPBA.cpp(380): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(112) : 参见“strcpy”的声明
+     1>BPBA.cpp(381): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(382): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(383): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(388): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(410): warning C4554: “|”: 检查运算符优先级可能存在的错误；使用圆括号阐明优先级
+     1>BPBA.cpp(533): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(378): warning C4101: “C2”: 未引用的局部变量
+     1>BPBA.cpp(456): warning C4101: “tick2”: 未引用的局部变量
+     1>BPBA.cpp(455): warning C4101: “rt”: 未引用的局部变量
+     1>BPBA.cpp(454): warning C4101: “rtn”: 未引用的局部变量
+     1>BPBA.cpp(456): warning C4101: “tick1”: 未引用的局部变量
+     1>BPBA.cpp(569): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdlib.h(937) : 参见“itoa”的声明
+     1>BPBA.cpp(570): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(571): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(572): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(577): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(594): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(595): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(659): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(230) : 参见“fscanf”的声明
+     1>BPBA.cpp(675): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+     1>BPBA.cpp(676): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+     1>BPBA.cpp(677): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+     1>BPBA.cpp(682): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(683): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>BPBA.cpp(686): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(719): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(733): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(734): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(736): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(745): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(749): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(856): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(863): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(873): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1069): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1076): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1080): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1124): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1003): warning C4101: “X”: 未引用的局部变量
+     1>BPBA.cpp(1360): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(1417): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(1749): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1750): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1798): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(1839): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2069): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2070): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2078): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2080): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2084): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2126): warning C4390: “;”: 找到空的受控语句；这是否是有意的?
+     1>BPBA.cpp(1726): warning C4101: “mini”: 未引用的局部变量
+     1>BPBA.cpp(2354): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2500): warning C4244: “return”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2572): warning C4101: “pp”: 未引用的局部变量
+     1>BPBA.cpp(2571): warning C4101: “rtcod”: 未引用的局部变量
+     1>BPBA.cpp(2568): warning C4101: “startOfEachColumn”: 未引用的局部变量
+     1>BPBA.cpp(2571): warning C4101: “k”: 未引用的局部变量
+     1>BPBA.cpp(2563): warning C4101: “objectiveCoefficient”: 未引用的局部变量
+     1>BPBA.cpp(2566): warning C4101: “reduce_falg”: 未引用的局部变量
+     1>BPBA.cpp(2843): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2875): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(2970): warning C4101: “rtcod”: 未引用的局部变量
+     1>BPBA.cpp(3486): warning C4800: “int”: 将值强制为布尔值“true”或“false”(性能警告)
+     1>BPBA.cpp(3561): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(3513): warning C4101: “Flow”: 未引用的局部变量
+     1>BPBA.cpp(3709): warning C4101: “pos2”: 未引用的局部变量
+     1>BPBA.cpp(3709): warning C4101: “pos1”: 未引用的局部变量
+     1>BPBA.cpp(3709): warning C4101: “pos2_in”: 未引用的局部变量
+     1>BPBA.cpp(3709): warning C4101: “pos1_in”: 未引用的局部变量
+     1>BPBA.cpp(4087): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4088): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4097): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4098): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4202): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4211): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4032): warning C4101: “lenth”: 未引用的局部变量
+     1>BPBA.cpp(4037): warning C4101: “MostFraArc”: 未引用的局部变量
+     1>BPBA.cpp(4370): warning C4101: “rtcod”: 未引用的局部变量
+     1>BPBA.cpp(4363): warning C4101: “l”: 未引用的局部变量
+     1>BPBA.cpp(4858): warning C4244: “+=”: 从“IloNum”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4871): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(4926): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4945): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4947): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(4844): warning C4101: “colnum”: 未引用的局部变量
+     1>BPBA.cpp(4984): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdlib.h(937) : 参见“itoa”的声明
+     1>BPBA.cpp(4985): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C++ conformant name: _itoa. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdlib.h(937) : 参见“itoa”的声明
+     1>BPBA.cpp(4986): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(4987): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(4988): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(4989): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(4990): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\string.h(118) : 参见“strcat”的声明
+     1>BPBA.cpp(4993): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(5222): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+     1>BPBA.cpp(5456): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5538): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5554): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5654): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5656): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5657): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5662): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5664): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5665): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5670): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5672): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5673): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5678): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5680): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5681): warning C4258: “i”: 忽略 For 循环中的定义；使用封闭范围中的定义
+                 BPBA.cpp(5493) : 忽略“i”的定义
+                 BPBA.cpp(5270) : 使用“i”的定义
+     1>BPBA.cpp(5826): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5849): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5875): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5880): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5885): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(5845): warning C4101: “sol1”: 未引用的局部变量
+     1>BPBA.cpp(5845): warning C4101: “sol3”: 未引用的局部变量
+     1>BPBA.cpp(6557): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6558): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+     1>BPBA.cpp(6595): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 E:\MicrosoftVisualStudio12\VC\include\stdio.h(211) : 参见“fopen”的声明
+     1>BPBA.cpp(6608): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6622): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6644): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6645): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6646): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6647): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6693): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6694): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6835): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>BPBA.cpp(6838): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+     1>BPBA.cpp(6905): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+     1>BPBA.cpp(6872): warning C4101: “max_pos”: 未引用的局部变量
+         正在生成代码...
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1328): warning C4700: 使用了未初始化的局部变量“now”
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4781): warning C4715: “CheckBranch”: 不是所有的控件路径都返回值
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5222): warning C4700: 使用了未初始化的局部变量“aa”
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(4113): warning C4715: “CMakeStack::CheckYuliu”: 不是所有的控件路径都返回值
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1133): warning C4700: 使用了未初始化的局部变量“maxIndex”
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2746): warning C4715: “CMyTS::CheckYuliu”: 不是所有的控件路径都返回值
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(943): warning C4715: “CStack::OuterMatch”: 不是所有的控件路径都返回值
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1192): warning C4715: “CStack::FixMatch”: 不是所有的控件路径都返回值
+     1>d:\dao\myprogram\batchdecision\6666\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1366): warning C4715: “CStack::Specmark”: 不是所有的控件路径都返回值
+       ResourceCompile:
+         C:\Program Files (x86)\Windows Kits\8.1\bin\x86\rc.exe /D _AFXDLL /l"0x0409" /nologo /fo"Debug\BPBA.res" BPBA.rc 
+       Link:
+         E:\MicrosoftVisualStudio12\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"D:\DAO\MyProgram\BatchDecision\6666\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\Debug\BPBA.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:E:\IBM\concert\lib\x64_windows_vs2013\stat_mda /LIBPATH:E:\IBM\cplex\lib\x64_windows_vs2013\stat_mda E:\IBM\cplex\lib\x64_windows_vs2013\stat_mda\cplex1271.lib E:\IBM\cplex\lib\x64_windows_vs2013\stat_mda\ilocplex.lib E:\IBM\concert\lib\x64_windows_vs2013\stat_mda\concert.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:E:\MicrosoftVisualStudio12\VC\Include\Manifest\dpiaware.manifest /DEBUG /PDB:"D:\DAO\MyProgram\BatchDecision\6666\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\Debug\BPBA.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE:NO /IMPLIB:"D:\DAO\MyProgram\BatchDecision\6666\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\Debug\BPBA.lib" /MACHINE:X86 /SAFESEH Debug\BPBA.res
+         Debug\BPBA.obj
+         Debug\furnace.obj
+         Debug\MakeStack.obj
+         Debug\MyList.obj
+         Debug\MyTS.obj
+         Debug\Ob.obj
+         Debug\Para.obj
+         Debug\stack.obj
+         Debug\stdafx.obj
+         Debug\VDS_NODE.obj
+         oslmd6030.lib
+     1>concert.lib(iloexpression.obj) : fatal error LNK1112: 模块计算机类型“x64”与目标计算机类型“X86”冲突
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V120\Microsoft.CppCommon.targets(607,5): error MSB6006: “link.exe”已退出，代码为 1112。
+     1>已完成生成项目“D:\DAO\MyProgram\BatchDecision\6666\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\BPBA\BPBA.vcxproj”(Build 个目标)的操作 - 失败。
+
+生成失败。
+
+已用时间 00:00:14.40

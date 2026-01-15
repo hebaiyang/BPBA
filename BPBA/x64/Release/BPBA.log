@@ -1,0 +1,612 @@
+﻿  stdafx.cpp
+  BPBA.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(326): warning C4996: '_vsnprintf': This function or variable may be unsafe. Consider using _vsnprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1400): note: 参见“_vsnprintf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(328): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\time.h(506): note: 参见“localtime”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(329): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1774): note: 参见“sprintf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(330): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1774): note: 参见“sprintf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(331): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1774): note: 参见“sprintf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(333): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(410): warning C4554: “|”: 检查运算符优先级是否存在的可能的错误；使用括号阐明优先级
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(539): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(379): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdlib.h(1323): note: 参见“itoa”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(380): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(133): note: 参见“strcpy”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(381): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(382): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(383): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(388): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(378): warning C4101: “C2”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(454): warning C4101: “rtn”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(456): warning C4101: “tick2”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(456): warning C4101: “tick1”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(455): warning C4101: “rt”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(575): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdlib.h(1323): note: 参见“itoa”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(576): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(577): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(578): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(583): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(600): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(601): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(681): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(682): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(683): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(688): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(689): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(692): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(664): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1197): note: 参见“fscanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(739): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(740): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(742): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(751): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(755): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(725): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(862): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(869): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(879): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1063): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1075): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1082): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1086): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1095): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1130): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1009): warning C4101: “X”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1158): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1366): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1423): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1755): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1756): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1804): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1845): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2070): warning C4244: “初始化”: 从“IloBool”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2075): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2076): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2084): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2086): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2090): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(1732): warning C4101: “mini”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2360): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2506): warning C4244: “return”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2580): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2689): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2578): warning C4101: “pp”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2577): warning C4101: “k”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2577): warning C4101: “rtcod”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2574): warning C4101: “startOfEachColumn”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2572): warning C4101: “reduce_falg”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2569): warning C4101: “objectiveCoefficient”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2849): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2881): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(2976): warning C4101: “rtcod”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3015): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3025): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3035): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3306): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3644): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3644): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3619): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3571): warning C4101: “Flow”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3767): warning C4101: “pos2_in”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3767): warning C4101: “pos2”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3767): warning C4101: “pos1”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(3767): warning C4101: “pos1_in”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4145): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4146): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4155): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4156): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4260): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4269): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4090): warning C4101: “lenth”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4095): warning C4101: “MostFraArc”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4611): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4428): warning C4101: “rtcod”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4421): warning C4101: “l”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4857): warning C4244: “初始化”: 从“IloBool”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4872): warning C4244: “初始化”: 从“IloInt”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4883): warning C4244: “初始化”: 从“IloInt”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4908): warning C4244: “=”: 从“IloInt”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4916): warning C4244: “+=”: 从“IloNum”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4984): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5003): warning C4244: “参数”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5005): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4929): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4902): warning C4101: “colnum”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5069): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5069): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5084): warning C4477: “fprintf”: 格式字符串“%lf”需要类型“double”的参数，但可变参数 1 拥有了类型“int”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5042): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdlib.h(1323): note: 参见“itoa”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5043): warning C4996: 'itoa': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _itoa. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdlib.h(1323): note: 参见“itoa”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5044): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5045): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5046): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5047): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5048): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\string.h(90): note: 参见“strcat”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5051): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5280): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5296): warning C4244: “初始化”: 从“IloBool”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5514): warning C4244: “=”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5582): warning C4244: “初始化”: 从“IloBool”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5596): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5612): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5680): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5884): warning C4244: “=”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5907): warning C4244: “初始化”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5933): warning C4244: “+=”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5938): warning C4244: “+=”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5943): warning C4244: “+=”: 从“TYPE”转换到“float”，可能丢失数据
+          with
+          [
+              TYPE=double
+          ]
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5995): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5903): warning C4101: “sol1”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(5903): warning C4101: “sol3”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6614): warning C4244: “初始化”: 从“IloBool”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6615): warning C4244: “初始化”: 从“IloNum”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6616): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6666): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6680): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6702): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6703): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6704): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6705): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6751): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6752): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6653): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6893): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6896): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6963): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(6930): warning C4101: “max_pos”: 未引用的局部变量
+  furnace.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\furnace.cpp(66): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\furnace.cpp(107): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+  MakeStack.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(63): warning C4477: “fscanf”: 格式字符串“%f”需要类型“float *”的参数，但可变参数 2 拥有了类型“double *”
+  e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(63): note: 请考虑在格式字符串中使用“%lf”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(63): warning C4477: “fscanf”: 格式字符串“%f”需要类型“float *”的参数，但可变参数 3 拥有了类型“double *”
+  e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(63): note: 请考虑在格式字符串中使用“%lf”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(63): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1197): note: 参见“fscanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(83): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1274): note: 参见“scanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(85): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1274): note: 参见“scanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(87): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1274): note: 参见“scanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(89): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1274): note: 参见“scanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(91): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(1274): note: 参见“scanf”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(229): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(282): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(296): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(331): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(338): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(351): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(358): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(371): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(378): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(391): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(398): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(411): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(418): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(431): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 15 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(438): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(473): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(221): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(235): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(309): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(171): warning C4101: “endtime”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(175): warning C4101: “file”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1662): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1721): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1759): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1763): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2010): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2015): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2036): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(1754): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2095): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2096): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(2991): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3024): warning C4804: “<”: 在操作中使用类型“bool”不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3050): warning C4804: “<”: 在操作中使用类型“bool”不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3076): warning C4804: “<”: 在操作中使用类型“bool”不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3102): warning C4804: “<”: 在操作中使用类型“bool”不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3129): warning C4804: “<”: 在操作中使用类型“bool”不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3518): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3554): warning C4805: “!=”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3588): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3592): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(3583): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(4083): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\makestack.cpp(4123): warning C4101: “flag”: 未引用的局部变量
+  MyList.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  MyTS.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(87): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(88): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(127): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(99): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(196): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(198): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(328): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(314): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(606): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(609): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(638): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(662): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(675): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(690): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(697): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(781): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(781): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(781): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 3 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(907): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(909): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(957): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(969): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(969): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(994): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1000): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1005): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1044): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1062): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1063): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1077): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1085): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1089): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1102): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1113): warning C4101: “maxobj”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1154): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1170): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1171): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1194): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1201): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1217): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1223): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1242): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1248): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1264): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1270): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1289): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1295): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1311): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 2 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 9 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1317): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 14 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1418): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 6 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 7 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 8 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 10 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 11 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 12 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1470): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 13 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1149): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1460): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1481): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1489): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1524): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1586): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1590): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1607): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1651): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1708): warning C4101: “a”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1709): warning C4101: “b”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1710): warning C4101: “c”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1805): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1836): warning C4244: “=”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1865): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(1968): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2239): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2259): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2412): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2417): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2505): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2542): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2547): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2561): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2602): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2716): warning C4805: “==”: 在操作中将类型“BOOL”与类型“bool”混合不安全
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2794): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2856): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2874): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2924): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2842): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2948): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2951): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2961): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3092): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 4 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3092): warning C4477: “fprintf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 5 拥有了类型“CString”
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3130): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(2941): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  d:\windows kits\10\include\10.0.17763.0\ucrt\stdio.h(208): note: 参见“fopen”的声明
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3159): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3192): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3250): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3251): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3252): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3253): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3254): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3345): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3355): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3440): warning C4244: “初始化”: 从“INT_PTR”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\myts.cpp(3479): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+  Ob.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\ob.cpp(318): warning C4244: “return”: 从“LONGLONG”转换到“int”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\ob.cpp(479): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\ob.cpp(346): warning C4101: “c”: 未引用的局部变量
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\ob.cpp(711): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\ob.cpp(765): warning C4554: “|”: 检查运算符优先级是否存在的可能的错误；使用括号阐明优先级
+  Para.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\para.cpp(25): warning C4305: “=”: 从“double”到“float”截断
+  stack.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(190): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(792): warning C4244: “+=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1039): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1040): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1619): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1627): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+  VDS_NODE.cpp
+  _WIN32_WINNT not defined. Defaulting to _WIN32_WINNT_MAXVER (see WinSDKVer.h)
+  正在生成代码
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(943): warning C4715: “CStack::OuterMatch”: 不是所有的控件路径都返回值
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\stack.cpp(1366): warning C4715: “CStack::Specmark”: 不是所有的控件路径都返回值
+e:\dao\myprogram\furnace\backup_unmodify\bpba141127最终（全-fixing+子问题有效不等式+动态上界）\bpba\bpba.cpp(4839): warning C4715: “CheckBranch”: 不是所有的控件路径都返回值
+  已完成代码的生成
+concert.lib(ilosstructi.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosstructi.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilohash.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilohash.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloalg.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloalg.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloenv.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloenv.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilostimei.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilostimei.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloallocator.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloallocator.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosatomi.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosatomi.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloserror.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloserror.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosdisplayi.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosdisplayi.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilorandom.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilorandom.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilothread.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilothread.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilossol.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilossol.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilotypes.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilotypes.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloexpression.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloexpression.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosbasic.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosbasic.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloset.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloset.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloconstraint.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloconstraint.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloanyexpr.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloanyexpr.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloextractable.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloextractable.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilomap.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilomap.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosmodel.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosmodel.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosolution.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosolution.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloiterator.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloiterator.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilossequencei.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilossequencei.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilocollection.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilocollection.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilocollectionstruct.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilocollectionstruct.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilosimplecollection.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilosimplecollection.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilocollectionoperator.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilocollectionoperator.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilocollectioniterator.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilocollectioniterator.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloskiplist.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloskiplist.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilonumfunci.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilonumfunci.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(iloparami.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(iloparami.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(ilointervalsi.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(ilointervalsi.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(evalkernel.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(evalkernel.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(evaluator.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(evaluator.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(evalexpand.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(evalexpand.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+concert.lib(strtod.obj) : warning LNK4099: 未找到 PDB“concert.pdb”(使用“concert.lib(strtod.obj)”或在“E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\concert.pdb”中寻找)；正在链接对象，如同没有调试信息一样
+  BPBA.vcxproj -> E:\DAO\MyProgram\Furnace\Backup_Unmodify\BPBA141127最终（全-fixing+子问题有效不等式+动态上界）\x64\Release\BPBA.exe
